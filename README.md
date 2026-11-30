@@ -40,7 +40,7 @@ The Power BI dashboard provides interactive visualizations to explore sales perf
 - Project Documentation
 
 ## Author
-* M Eshwar**
+ M Eshwar
 
 MBA – Business Analytics
 
