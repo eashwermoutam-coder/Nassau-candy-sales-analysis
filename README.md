@@ -39,6 +39,17 @@ The  dashboard provides interactive visualizations to explore sales performance,
 - Dashboard Screenshots
 - Project Documentation
 
+  
+## Project Links
+**GitHub Repository:**  
+[View Source Code](https://github.com/eashwermoutam-coder/Nassau-candy-sales-analysis)
+
+**Live Streamlit Dashboard:**  
+[Open Interactive Dashboard](https://4hun6vqzh2ngmgkaby8eor.streamlit.app/)
+
+**Project Research Paper:**  
+[View Research Paper](https://drive.google.com/file/d/1VUums2o6-3ns1wE79mHpfctVXQZ_Sunh/view?usp=drivesdk)  
+
 ## Author
  M Eshwar
 
