@@ -23,7 +23,7 @@ This project focuses on analyzing Nassau Candy sales data using Microsoft Excel 
 - Key Performance Indicators (KPIs).
 
 ## Project Dashboard
-The Power BI dashboard provides interactive visualizations to explore sales performance, product trends, and regional insights.
+The  dashboard provides interactive visualizations to explore sales performance, product trends, and regional insights.
 
 ## Key Learnings
 - Practical experience in data cleaning and analysis.
