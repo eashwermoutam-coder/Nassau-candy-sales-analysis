@@ -1,7 +1,7 @@
 #  Nassau Candy Sales Analysis
 
 ## Project Overview
-This project focuses on analyzing Nassau Candy sales data using Microsoft Excel and Power BI. The objective is to understand sales performance, identify trends, evaluate product performance, and generate meaningful business insights through data analysis and interactive dashboards.
+This project focuses on analyzing Nassau Candy sales data using Microsoft Excel and Python. The objective is to understand sales performance, identify trends, evaluate product performance, and generate meaningful business insights through data analysis and interactive dashboards.
 
 ## Project Objectives
 - Analyze overall sales performance.
@@ -12,7 +12,7 @@ This project focuses on analyzing Nassau Candy sales data using Microsoft Excel 
 
 ##  Tools & Technologies
 - **Microsoft Excel:** Data cleaning, data preparation, and analysis.
-- **Microsoft Power BI:** Data visualization, interactive dashboards, and reporting.
+- **python:** Data visualization, interactive dashboards, and reporting.
 
 ## Key Analysis
 - Overall sales analysis.
