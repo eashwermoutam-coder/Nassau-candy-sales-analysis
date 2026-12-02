@@ -35,8 +35,7 @@ The  dashboard provides interactive visualizations to explore sales performance,
 ## Project Files
 - Excel Dataset
 - Excel Analysis
-- Power BI Dashboard
-- Dashboard Screenshots
+- python 
 - Project Documentation
 
   
